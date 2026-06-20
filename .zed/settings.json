@@ -1,0 +1,13 @@
+{
+  "context_servers": {
+    "mcp-docs-server": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@assistant-ui/mcp-docs-server"
+      ],
+      "env": {}
+    }
+  }
+}
